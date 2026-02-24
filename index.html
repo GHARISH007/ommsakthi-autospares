@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="OMM Sakthi Auto Spares – Pondicherry's trusted A to Z auto spare parts dealer for Bajaj RE, Bajaj FE, Piaggio APE, and Mahindra Alfa. Genuine parts, affordable prices." />
+    <meta name="keywords"
+        content="auto spare parts, Bajaj RE, Bajaj FE, Piaggio APE, Mahindra Alfa, Pondicherry, auto rickshaw spare parts, OMM Sakthi" />
+    <meta name="author" content="OMM Sakthi Auto Spares" />
+    <meta property="og:title" content="OMM Sakthi Auto Spares – Pondicherry" />
+    <meta property="og:description"
+        content="A to Z Auto Spares for Bajaj, Piaggio & Mahindra Vehicles in Pondicherry." />
+    <meta property="og:type" content="website" />
+    <title>OMM Sakthi Auto Spares | Pondicherry</title>
+
+    <!-- Favicon / Browser Tab Icon -->
+    <link rel="icon" type="image/jpeg" href="icon.jfif" />
+    <link rel="apple-touch-icon" href="icon.jfif" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Rajdhani:wght@500;600;700&family=Mukta:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- EmailJS SDK (for query form email sending) -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+
+            <!-- Brand (with deity icon image) -->
+            <div class="nav-brand">
+                <div class="brand-icon-img">
+                    <img src="icon.jfif" alt="OMM Sakthi Auto Spares Icon" />
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">OMM Sakthi</span>
+                    <span class="brand-sub" data-i18n="nav_brand_sub">Auto Spares</span>
+                </div>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link" data-i18n="nav_home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav_about">About</a></li>
+                <li><a href="#visiting-card" class="nav-link">Our Card</a></li>
+                <li><a href="#products" class="nav-link" data-i18n="nav_products">Products</a></li>
+                <li><a href="#brands" class="nav-link" data-i18n="nav_brands">Brands</a></li>
+                <li><a href="#why-us" class="nav-link" data-i18n="nav_whyus">Why Us</a></li>
+                <li><a href="#query" class="nav-link">Query</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a></li>
+                <li>
+                    <a href="tel:+919843394160" class="nav-cta" id="nav-call-btn">
+                        <i class="fas fa-phone"></i>
+                        <span data-i18n="call_now">Call Now</span>
+                    </a>
+                </li>
+                <li></li>
+                <a href="https://wa.me/918610428823?text=Hello%2C%20I%20need%20spare%20parts%20for%20my%20vehicle.%20Can%20you%20help%3F"
+                    target="_blank" rel="noopener noreferrer" class="nav-cta nav-cta-wa" id="nav-wa-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+                </li>
+
+                <!-- Language Toggle (inside mobile menu too) -->
+                <li class="lang-toggle-li">
+                    <div class="lang-toggle" id="langToggle" role="group" aria-label="Select Language">
+                        <button class="lang-btn active" id="btn-en" data-lang-switch="en" aria-pressed="true">
+                            <span class="lang-flag">🇬🇧</span> EN
+                        </button>
+                        <span class="lang-divider">|</span>
+                        <button class="lang-btn" id="btn-ta" data-lang-switch="ta" aria-pressed="false">
+                            <span class="lang-flag">🇮🇳</span> தமிழ்
+                        </button>
+                    </div>
+                </li>
+            </ul>
+
+            <!-- Desktop language toggle (outside nav-links for position) -->
+            <div class="lang-toggle lang-toggle-desktop" id="langToggleDesktop" role="group"
+                aria-label="Select Language">
+                <button class="lang-btn active" id="btn-en-d" data-lang-switch="en" aria-pressed="true">
+                    <span class="lang-flag">🇬🇧</span> EN
+                </button>
+                <span class="lang-divider">|</span>
+                <button class="lang-btn" id="btn-ta-d" data-lang-switch="ta" aria-pressed="false">
+                    <span class="lang-flag">🇮🇳</span> தமிழ்
+                </button>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-shield-halved"></i>
+                <span data-i18n="hero_badge">Pondicherry's Most Trusted Spare Parts Dealer</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-omm">OMM Sakthi</span>
+                <span class="title-auto" data-i18n="hero_title_auto">Auto Spares</span>
+            </h1>
+            <p class="hero-tagline" data-i18n="hero_tagline">
+                A to Z Auto Spares for <strong>Bajaj, Piaggio &amp; Mahindra</strong> Vehicles
+            </p>
+            <p class="hero-sub" data-i18n="hero_sub">Genuine Parts · Affordable Prices · Fast Availability</p>
+
+            <div class="hero-actions">
+                <a href="tel:+919843394160" class="btn-primary" id="hero-call-btn">
+                    <i class="fas fa-phone-volume"></i>
+                    <span data-i18n="call_now">Call Now</span>
+                    <span class="btn-number">98433 94160</span>
+                </a>
+                <a href="#products" class="btn-secondary" id="hero-explore-btn">
+                    <i class="fas fa-arrow-down"></i>
+                    <span data-i18n="explore_parts">Explore Parts</span>
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="500">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label" data-i18n="stat_parts">Parts Available</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="4">0</span>
+                    <span class="stat-label" data-i18n="stat_brands">Vehicle Brands</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label" data-i18n="stat_years">Years Experience</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll-indicator">
+            <div class="scroll-dot"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="about_tag">Who We Are</span>
+                <h2 class="section-title"><span data-i18n="about_title">About</span> <span class="highlight"
+                        data-i18n="about_title_us">Us</span></h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-img-wrapper">
+                        <div class="about-img-placeholder">
+                            <img src="icon.jfif" alt="OMM Sakthi" class="about-deity-img" />
+                            <span data-i18n="shop_name_full">OMM Sakthi Auto Spares</span>
+                            <span class="img-sub" data-i18n="city_name">Pondicherry</span>
+                        </div>
+                        <div class="about-badge-float">
+                            <i class="fas fa-certificate"></i>
+                            <span data-i18n="trusted_dealer">Trusted Dealer</span>
+                        </div>
+                    </div>
+                    <div class="about-experience-tag">
+                        <span class="exp-number">10<sup>+</sup></span>
+                        <span class="exp-label" data-i18n="years_service">Years of Service</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <h3 class="about-heading" data-i18n="about_heading">Your Reliable Auto Spare Parts Partner in
+                        Pondicherry</h3>
+                    <p class="about-text" data-i18n="about_p1">
+                        Welcome to <strong>OMM Sakthi Auto Spares</strong> — Pondicherry's most trusted destination for
+                        genuine
+                        and compatible spare parts for three-wheelers and commercial auto vehicles. Located in the heart
+                        of
+                        <strong>Ayyanar Nagar, Pillaithottam</strong>, we have been proudly serving customers across
+                        Pondicherry
+                        and surrounding regions with high-quality auto components.
+                    </p>
+                    <p class="about-text" data-i18n="about_p2">
+                        Under the expert guidance of <strong>R.K. Gopalakrishnan</strong>, our shop stocks an exhaustive
+                        range
+                        of A to Z spare parts — from engine internals to electrical components — ensuring you get
+                        exactly what
+                        you need, when you need it. We prioritize customer satisfaction, product quality, and honest
+                        pricing
+                        above everything else.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-check-circle"></i></div>
+                            <div>
+                                <strong data-i18n="hl1_title">Genuine OEM Parts</strong>
+                                <p data-i18n="hl1_desc">Original manufacturer-quality parts for lasting performance</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-check-circle"></i></div>
+                            <div>
+                                <strong data-i18n="hl2_title">Customer Trust</strong>
+                                <p data-i18n="hl2_desc">Hundreds of satisfied customers across Pondicherry</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-check-circle"></i></div>
+                            <div>
+                                <strong data-i18n="hl3_title">Expert Guidance</strong>
+                                <p data-i18n="hl3_desc">Professional advice to find the right part every time</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn-primary inline-btn" id="about-contact-btn">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span data-i18n="visit_shop">Visit Our Shop</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== VISITING CARD SECTION ========== -->
+    <section class="visiting-card-section section" id="visiting-card">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Business Card</span>
+                <h2 class="section-title"><span>Our </span><span class="highlight">Visiting Card</span></h2>
+                <div class="title-underline"></div>
+                <p class="section-desc">Your trusted auto spare parts partner — save our contact for quick access</p>
+            </div>
+
+            <div class="vc-layout">
+                <!-- Left: Deity icon + details -->
+                <div class="vc-info-panel">
+                    <div class="vc-deity-wrap">
+                        <img src="icon.jfif" alt="OMM Sakthi Deity" class="vc-deity-img" />
+                        <div class="vc-deity-glow"></div>
+                    </div>
+                    <div class="vc-store-details">
+                        <h3 class="vc-store-name">OMM Sakthi Auto Spares</h3>
+                        <p class="vc-store-tamil">ஓம் சக்தி ஆட்டோ ஸ்பேர்ஸ்</p>
+                        <div class="vc-detail-row">
+                            <i class="fas fa-user-tie"></i>
+                            <span>R.K. Gopalakrishnan</span>
+                        </div>
+                        <div class="vc-detail-row">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+919843394160">98433 94160</a>
+                        </div>
+                        <div class="vc-detail-row">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>127, Thennansalai St, Ayyanar Nagar,<br>Pillaithottam, Pondicherry – 605013</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Actual visiting card image -->
+                <div class="vc-card-display">
+                    <div class="vc-card-frame" id="vcCardFrame">
+                        <div class="vc-card-inner">
+                            <div class="vc-card-front">
+                                <img src="card.jfif" alt="OMM Sakthi Auto Spares Visiting Card" class="vc-card-img" />
+                                <div class="vc-card-shine"></div>
+                            </div>
+                        </div>
+                        <!-- Decorative corner tags -->
+                        <div class="vc-corner vc-corner-tl"></div>
+                        <div class="vc-corner vc-corner-tr"></div>
+                        <div class="vc-corner vc-corner-bl"></div>
+                        <div class="vc-corner vc-corner-br"></div>
+                    </div>
+                    <div class="vc-card-actions">
+                        <a href="tel:+919843394160" class="btn-primary" id="vc-call-btn">
+                            <i class="fas fa-phone-volume"></i>
+                            <span>Call Now</span>
+                        </a>
+                        <a href="https://wa.me/918610428823" target="_blank" rel="noopener noreferrer"
+                            class="btn-whatsapp" id="vc-whatsapp-btn">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCTS / SERVICES SECTION ========== -->
+    <section class="products section dark-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag light" data-i18n="prod_tag">Our Inventory</span>
+                <h2 class="section-title light">
+                    <span data-i18n="prod_title">Parts &amp; </span><span class="highlight-orange"
+                        data-i18n="prod_title2">Services</span>
+                </h2>
+                <div class="title-underline orange"></div>
+                <p class="section-desc light" data-i18n="prod_desc">Comprehensive range of spare parts for all major
+                    three-wheeler brands</p>
+            </div>
+
+            <div class="products-grid">
+
+                <div class="product-card" id="product-engine">
+                    <div class="product-icon-wrap"><i class="fas fa-cogs"></i></div>
+                    <h3 data-i18n="p1_title">Engine Parts</h3>
+                    <p data-i18n="p1_desc">Pistons, cylinders, crankshafts, camshafts, valves, gaskets, and complete
+                        engine kits for optimal performance.</p>
+                    <div class="product-tags">
+                        <span data-i18n="p1_t1">Pistons</span><span data-i18n="p1_t2">Cylinders</span><span
+                            data-i18n="p1_t3">Gaskets</span>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-brake">
+                    <div class="product-icon-wrap"><i class="fas fa-circle-stop"></i></div>
+                    <h3 data-i18n="p2_title">Brake Systems</h3>
+                    <p data-i18n="p2_desc">Brake drums, brake shoes, brake pads, master cylinders, wheel cylinders, and
+                        hydraulic brake components.</p>
+                    <div class="product-tags">
+                        <span data-i18n="p2_t1">Brake Drums</span><span data-i18n="p2_t2">Brake Shoes</span><span
+                            data-i18n="p2_t3">Pads</span>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-clutch">
+                    <div class="product-icon-wrap"><i class="fas fa-circle-nodes"></i></div>
+                    <h3 data-i18n="p3_title">Clutch &amp; Gear Parts</h3>
+                    <p data-i18n="p3_desc">Clutch plates, clutch springs, gear sets, gear shafts, bearings, and complete
+                        transmission components.</p>
+                    <div class="product-tags">
+                        <span data-i18n="p3_t1">Clutch Plates</span><span data-i18n="p3_t2">Gear Sets</span><span
+                            data-i18n="p3_t3">Bearings</span>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-electrical">
+                    <div class="product-icon-wrap"><i class="fas fa-bolt"></i></div>
+                    <h3 data-i18n="p4_title">Electrical Components</h3>
+                    <p data-i18n="p4_desc">Starters, alternators, CDI units, wiring harnesses, switches, headlights,
+                        indicators, and battery accessories.</p>
+                    <div class="product-tags">
+                        <span data-i18n="p4_t1">CDI Units</span><span data-i18n="p4_t2">Starters</span><span
+                            data-i18n="p4_t3">Wiring</span>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-suspension">
+                    <div class="product-icon-wrap"><i class="fas fa-car-side"></i></div>
+                    <h3 data-i18n="p5_title">Suspension Parts</h3>
+                    <p data-i18n="p5_desc">Shock absorbers, leaf springs, rubber bushes, tie rods, ball joints, and
+                        complete suspension assemblies.</p>
+                    <div class="product-tags">
+                        <span data-i18n="p5_t1">Shock Absorbers</span><span data-i18n="p5_t2">Springs</span><span
+                            data-i18n="p5_t3">Bushes</span>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-body">
+                    <div class="product-icon-wrap"><i class="fas fa-layer-group"></i></div>
+                    <h3 data-i18n="p6_title">Body &amp; Exterior Parts</h3>
+                    <p data-i18n="p6_desc">Footrest, mudguards, body panels, cabin frames, hood covers, mirrors, and
+                        exterior finishing parts.</p>
+                    <div class="product-tags">
+                        <span data-i18n="p6_t1">Body Panels</span><span data-i18n="p6_t2">Mudguards</span><span
+                            data-i18n="p6_t3">Cabin</span>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-fuel">
+                    <div class="product-icon-wrap"><i class="fas fa-gas-pump"></i></div>
+                    <h3 data-i18n="p7_title">Fuel System Parts</h3>
+                    <p data-i18n="p7_desc">Carburettors, fuel pumps, fuel filters, fuel tanks, petcock valves, and
+                        complete fuel delivery system parts.</p>
+                    <div class="product-tags">
+                        <span data-i18n="p7_t1">Carburettor</span><span data-i18n="p7_t2">Fuel Pump</span><span
+                            data-i18n="p7_t3">Filters</span>
+                    </div>
+                </div>
+
+                <div class="product-card" id="product-oem">
+                    <div class="product-icon-wrap"><i class="fas fa-shield-halved"></i></div>
+                    <h3 data-i18n="p8_title">OEM &amp; Compatible Parts</h3>
+                    <p data-i18n="p8_desc">Original equipment manufacturer parts and high-quality compatible
+                        alternatives that meet or exceed OEM specifications.</p>
+                    <div class="product-tags">
+                        <span data-i18n="p8_t1">OEM Parts</span><span data-i18n="p8_t2">Compatible</span><span
+                            data-i18n="p8_t3">Certified</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BRANDS SECTION ========== -->
+    <section class="brands section" id="brands">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="brands_tag">Our Speciality</span>
+                <h2 class="section-title">
+                    <span data-i18n="brands_title">Brands We </span><span class="highlight"
+                        data-i18n="brands_title2">Support</span>
+                </h2>
+                <div class="title-underline"></div>
+                <p class="section-desc" data-i18n="brands_desc">We stock complete spare parts for these leading
+                    three-wheeler vehicle brands</p>
+            </div>
+
+            <div class="brands-grid">
+
+                <div class="brand-card" id="brand-bajaj-re">
+                    <div class="brand-icon-circle"><i class="fas fa-truck-pickup"></i></div>
+                    <h3>Bajaj Auto RE</h3>
+                    <p data-i18n="b1_desc">Complete spare parts for the iconic Bajaj RE three-wheeler auto rickshaw —
+                        from engine to bodywork.</p>
+                    <div class="brand-badge" data-i18n="full_range">Full Range Available</div>
+                </div>
+
+                <div class="brand-card" id="brand-bajaj-fe">
+                    <div class="brand-icon-circle"><i class="fas fa-truck"></i></div>
+                    <h3>Bajaj Auto FE</h3>
+                    <p data-i18n="b2_desc">Genuine and compatible parts for the Bajaj FE cargo auto — all mechanical and
+                        electrical components in stock.</p>
+                    <div class="brand-badge" data-i18n="full_range">Full Range Available</div>
+                </div>
+
+                <div class="brand-card" id="brand-piaggio">
+                    <div class="brand-icon-circle"><i class="fas fa-shuttle-space"></i></div>
+                    <h3>Piaggio APE</h3>
+                    <p data-i18n="b3_desc">Specialized spare parts for Piaggio APE series — Italian-designed
+                        three-wheelers covered comprehensively.</p>
+                    <div class="brand-badge" data-i18n="full_range">Full Range Available</div>
+                </div>
+
+                <div class="brand-card" id="brand-mahindra">
+                    <div class="brand-icon-circle"><i class="fas fa-truck-front"></i></div>
+                    <h3>Mahindra Alfa</h3>
+                    <p data-i18n="b4_desc">All spare parts for the powerful Mahindra Alfa three-wheeler — engine,
+                        suspension, electrical, and more.</p>
+                    <div class="brand-badge" data-i18n="full_range">Full Range Available</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US SECTION ========== -->
+    <section class="why-us section dark-section" id="why-us">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag light" data-i18n="why_tag">Our Advantage</span>
+                <h2 class="section-title light">
+                    <span data-i18n="why_title">Why Choose </span><span class="highlight-orange"
+                        data-i18n="why_title2">Us?</span>
+                </h2>
+                <div class="title-underline orange"></div>
+            </div>
+
+            <div class="why-grid">
+
+                <div class="why-card" id="why-genuine">
+                    <div class="why-number">01</div>
+                    <div class="why-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 data-i18n="w1_title">Genuine Spare Parts</h3>
+                    <p data-i18n="w1_desc">We source only authentic, high-quality spare parts directly from authorized
+                        distributors. No compromise on quality — ever.</p>
+                </div>
+
+                <div class="why-card" id="why-price">
+                    <div class="why-number">02</div>
+                    <div class="why-icon"><i class="fas fa-tags"></i></div>
+                    <h3 data-i18n="w2_title">Affordable Prices</h3>
+                    <p data-i18n="w2_desc">Get the best market prices without sacrificing quality. We believe genuine
+                        spare parts should be accessible to all vehicle owners.</p>
+                </div>
+
+                <div class="why-card" id="why-availability">
+                    <div class="why-number">03</div>
+                    <div class="why-icon"><i class="fas fa-warehouse"></i></div>
+                    <h3 data-i18n="w3_title">Fast Availability</h3>
+                    <p data-i18n="w3_desc">Extensive stock maintained at all times. Most parts available off-the-shelf
+                        for quick purchase without delays or waiting periods.</p>
+                </div>
+
+                <div class="why-card" id="why-trusted">
+                    <div class="why-number">04</div>
+                    <div class="why-icon"><i class="fas fa-handshake"></i></div>
+                    <h3 data-i18n="w4_title">Trusted Local Dealer</h3>
+                    <p data-i18n="w4_desc">A trusted establishment in Pondicherry with years of experience serving local
+                        mechanics, drivers, and fleet operators.</p>
+                </div>
+
+                <div class="why-card" id="why-expert">
+                    <div class="why-number">05</div>
+                    <div class="why-icon"><i class="fas fa-user-gear"></i></div>
+                    <h3 data-i18n="w5_title">Expert Knowledge</h3>
+                    <p data-i18n="w5_desc">Our team has deep knowledge of all three-wheeler models. Get the right part
+                        the first time with our expert recommendation.</p>
+                </div>
+
+                <div class="why-card" id="why-support">
+                    <div class="why-number">06</div>
+                    <div class="why-icon"><i class="fas fa-headset"></i></div>
+                    <h3 data-i18n="w6_title">After-Sales Support</h3>
+                    <p data-i18n="w6_desc">We stand behind every product we sell. Our dedicated support ensures complete
+                        satisfaction long after your purchase.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="contact_tag">Get In Touch</span>
+                <h2 class="section-title">
+                    <span data-i18n="contact_title">Contact </span><span class="highlight"
+                        data-i18n="contact_title2">Us</span>
+                </h2>
+                <div class="title-underline"></div>
+                <p class="section-desc" data-i18n="contact_desc">Visit us in Pondicherry or give us a call — we're
+                    always ready to help</p>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-info-card">
+                    <h3 class="contact-card-title">
+                        <i class="fas fa-store"></i> OMM Sakthi Auto Spares
+                    </h3>
+
+                    <div class="contact-item" id="contact-phone">
+                        <div class="contact-item-icon"><i class="fas fa-phone-volume"></i></div>
+                        <div class="contact-item-content">
+                            <span class="contact-label" data-i18n="lbl_phone">Call / WhatsApp</span>
+                            <a href="tel:+919843394160" class="contact-value phone-link">98433 94160</a>
+                            <span class="contact-sub" data-i18n="tap_call">Tap to call directly</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item" id="contact-address">
+                        <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-item-content">
+                            <span class="contact-label" data-i18n="lbl_address">Shop Address</span>
+                            <span class="contact-value" data-i18n="address_full">
+                                127, Thennansalai Street,<br />Ayyanar Nagar, Pillaithottam,<br />Pondicherry – 605013
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item" id="contact-owner">
+                        <div class="contact-item-icon"><i class="fas fa-user-tie"></i></div>
+                        <div class="contact-item-content">
+                            <span class="contact-label" data-i18n="lbl_owner">Proprietor</span>
+                            <span class="contact-value">R.K. Gopalakrishnan</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item" id="contact-hours">
+                        <div class="contact-item-icon"><i class="fas fa-clock"></i></div>
+                        <div class="contact-item-content">
+                            <span class="contact-label" data-i18n="lbl_hours">Business Hours</span>
+                            <div class="hours-grid">
+                                <div class="hours-row">
+                                    <span class="days" data-i18n="days_monsat">Mon – Sat</span>
+                                    <span class="time open">8:00 AM – 8:00 PM</span>
+                                </div>
+                                <div class="hours-row">
+                                    <span class="days" data-i18n="days_sun">Sunday</span>
+                                    <span class="time open">9:00 AM – 2:00 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item" id="contact-whatsapp">
+                        <div class="contact-item-icon" style="background:linear-gradient(135deg,#25d366,#128c7e)">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-item-content">
+                            <span class="contact-label">WhatsApp Chat</span>
+                            <a href="https://wa.me/918610428823?text=Hello%2C%20I%20need%20spare%20parts%20for%20my%20vehicle.%20Can%20you%20help%3F"
+                                target="_blank" rel="noopener noreferrer" class="contact-value phone-link"
+                                style="color:#25d366">
+                                +91 98433 94160
+                            </a>
+                            <span class="contact-sub">Tap to chat on WhatsApp</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item" id="contact-facebook">
+                        <div class="contact-item-icon" style="background:linear-gradient(135deg,#1877f2,#0a5dc2)">
+                            <i class="fab fa-facebook-f"></i>
+                        </div>
+                        <div class="contact-item-content">
+                            <span class="contact-label">Facebook Page</span>
+                            <a href="https://www.facebook.com/share/1GBxUjeFmU/" target="_blank"
+                                rel="noopener noreferrer" class="contact-value phone-link" style="color:#1877f2">
+                                Visit Our Facebook Page
+                            </a>
+                            <span class="contact-sub">Tap to view our Facebook page</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item" id="contact-wa-group">
+                        <div class="contact-item-icon" style="background:linear-gradient(135deg,#25d366,#128c7e)">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-item-content">
+                            <span class="contact-label">WhatsApp Group</span>
+                            <a href="https://chat.whatsapp.com/CGDxjmqDj2zGYr8PdLMsyZ?mode=gi_t" target="_blank"
+                                rel="noopener noreferrer" class="contact-value phone-link" style="color:#25d366">
+                                Join Our WhatsApp Group
+                            </a>
+                            <span class="contact-sub">Tap to join our spare parts update group</span>
+                        </div>
+                    </div>
+
+                    <a href="tel:+919843394160" class="btn-primary full-width-btn" id="contact-call-btn">
+                        <i class="fas fa-phone-volume"></i>
+                        <span data-i18n="call_now_num">Call Now: 98433 94160</span>
+                    </a>
+                </div>
+
+                <div class="contact-right-col">
+
+                    <div class="contact-map-card" id="contact-map">
+                        <div class="map-header">
+                            <i class="fas fa-map"></i>
+                            <span data-i18n="find_map">Find Us on Map (Please click get direction for exact
+                                location)</span>
+                        </div>
+                        <div class="map-wrapper">
+                            <iframe src="https://maps.google.com/maps?q=11.9352,79.8136&z=17&output=embed" width="100%"
+                                height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade" title="OMM Sakthi Auto Spares Location">
+                            </iframe>
+                        </div>
+                        <a href="https://maps.app.goo.gl/WcSyBbW91WzxdRA98" target="_blank" rel="noopener noreferrer"
+                            class="map-directions-btn" id="get-directions-btn">
+                            <i class="fas fa-directions"></i>
+                            <span data-i18n="get_directions">Get Directions</span>
+                        </a>
+                    </div>
+
+                    <!-- WhatsApp Group QR Card -->
+                    <div class="wa-group-card" id="wa-group-card">
+                        <div class="wa-group-header">
+                            <div class="wa-group-header-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <h3 class="wa-group-title">Join Our WhatsApp Group</h3>
+                                <p class="wa-group-subtitle">Scan QR or tap button to join spare parts update group</p>
+                            </div>
+                        </div>
+                        <div class="wa-group-body">
+                            <div class="wa-qr-wrapper">
+                                <img src="whatappgroupqr.jpeg" alt="WhatsApp Group QR Code – OMM Sakthi Auto Spares"
+                                    class="wa-qr-img" />
+                                <div class="wa-qr-badge"><i class="fab fa-whatsapp"></i> Scan to Join</div>
+                            </div>
+                            <div class="wa-group-info">
+                                <div class="wa-group-feature">
+                                    <i class="fas fa-bell"></i>
+                                    <span>Get instant spare parts availability updates</span>
+                                </div>
+                                <div class="wa-group-feature">
+                                    <i class="fas fa-tag"></i>
+                                    <span>Exclusive offers & new stock alerts</span>
+                                </div>
+                                <div class="wa-group-feature">
+                                    <i class="fas fa-users"></i>
+                                    <span>Connect with our community of auto owners</span>
+                                </div>
+                                <a href="https://chat.whatsapp.com/CGDxjmqDj2zGYr8PdLMsyZ?mode=gi_t" target="_blank"
+                                    rel="noopener noreferrer" class="wa-join-btn" id="wa-join-group-btn">
+                                    <i class="fab fa-whatsapp"></i>
+                                    <span>Join WhatsApp Group</span>
+                                    <i class="fas fa-arrow-right wa-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== QUERY / ENQUIRY SECTION ========== -->
+    <section class="query-section section dark-section" id="query">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag light" data-i18n="query_tag">Quick Enquiry</span>
+                <h2 class="section-title light">
+                    <span data-i18n="query_title">Send Us a </span><span class="highlight-orange"
+                        data-i18n="query_title2">Query</span>
+                </h2>
+                <div class="title-underline orange"></div>
+                <p class="section-desc light" data-i18n="query_desc">Tell us what spare part you need — we'll get back
+                    to you quickly!</p>
+            </div>
+
+            <div class="query-layout">
+
+                <!-- Left side: quick info -->
+                <div class="query-info">
+                    <div class="query-info-card">
+                        <div class="qi-icon"><i class="fas fa-bolt"></i></div>
+                        <div>
+                            <h4 data-i18n="qi1_title">Quick Response</h4>
+                            <p data-i18n="qi1_desc">We respond to all queries within a few hours during business hours.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="query-info-card">
+                        <div class="qi-icon"><i class="fas fa-boxes-stacked"></i></div>
+                        <div>
+                            <h4 data-i18n="qi2_title">500+ Parts in Stock</h4>
+                            <p data-i18n="qi2_desc">Huge inventory covering Bajaj RE/FE, Piaggio APE &amp; Mahindra
+                                Alfa.</p>
+                        </div>
+                    </div>
+                    <div class="query-info-card">
+                        <div class="qi-icon"><i class="fas fa-phone-volume"></i></div>
+                        <div>
+                            <h4 data-i18n="qi3_title">Call Directly</h4>
+                            <p data-i18n="qi3_desc">Prefer a call? Reach us at <a href="tel:+919843394160">98433
+                                    94160</a> anytime.</p>
+                        </div>
+                    </div>
+                    <div class="query-info-card">
+                        <div class="qi-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h4 data-i18n="qi4_title">WhatsApp Us</h4>
+                            <p data-i18n="qi4_desc">Send a message on WhatsApp for fastest part availability check.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right side: Query form -->
+                <div class="query-form-wrap">
+                    <form class="query-form" id="queryForm" novalidate>
+                        <div class="qf-row">
+                            <div class="qf-field">
+                                <label for="qf-name"><i class="fas fa-user"></i> <span data-i18n="qf_name_lbl">Your
+                                        Name</span> <span class="req">*</span></label>
+                                <input type="text" id="qf-name" name="name" data-i18n-placeholder="qf_name_ph"
+                                    placeholder="e.g. Ravi Kumar" required autocomplete="name" />
+                                <span class="qf-error" id="err-name" data-i18n="qf_err_name">Please enter your
+                                    name.</span>
+                            </div>
+                            <div class="qf-field">
+                                <label for="qf-phone"><i class="fas fa-phone"></i> <span data-i18n="qf_phone_lbl">Mobile
+                                        Number</span> <span class="req">*</span></label>
+                                <input type="tel" id="qf-phone" name="phone" data-i18n-placeholder="qf_phone_ph"
+                                    placeholder="e.g. 98433 00000" required autocomplete="tel" maxlength="15" />
+                                <span class="qf-error" id="err-phone" data-i18n="qf_err_phone">Please enter a valid
+                                    10-digit number.</span>
+                            </div>
+                        </div>
+
+                        <div class="qf-row">
+                            <div class="qf-field">
+                                <label for="qf-vehicle"><i class="fas fa-truck-pickup"></i> <span
+                                        data-i18n="qf_vehicle_lbl">Vehicle Type</span> <span
+                                        class="req">*</span></label>
+                                <select id="qf-vehicle" name="vehicle" required>
+                                    <option value="" data-i18n="qf_vehicle_opt0">-- Select Vehicle --</option>
+                                    <option value="Bajaj RE">Bajaj Auto RE</option>
+                                    <option value="Bajaj FE">Bajaj Auto FE</option>
+                                    <option value="Piaggio APE">Piaggio APE</option>
+                                    <option value="Mahindra Alfa">Mahindra Alfa</option>
+                                    <option value="Other" data-i18n="qf_vehicle_other">Other</option>
+                                </select>
+                                <span class="qf-error" id="err-vehicle" data-i18n="qf_err_vehicle">Please select a
+                                    vehicle type.</span>
+                            </div>
+                            <div class="qf-field">
+                                <label for="qf-part"><i class="fas fa-cogs"></i> <span data-i18n="qf_part_lbl">Part Name
+                                        / Number</span></label>
+                                <input type="text" id="qf-part" name="part" data-i18n-placeholder="qf_part_ph"
+                                    placeholder="e.g. Brake Drum, CDI Unit…" autocomplete="off" />
+                            </div>
+                        </div>
+
+                        <div class="qf-field qf-full">
+                            <label for="qf-message"><i class="fas fa-comment-dots"></i> <span
+                                    data-i18n="qf_msg_lbl">Your Message</span> <span class="req">*</span></label>
+                            <textarea id="qf-message" name="message" rows="4" data-i18n-placeholder="qf_msg_ph"
+                                placeholder="Describe what you need or ask any question about spare parts…"
+                                required></textarea>
+                            <span class="qf-error" id="err-message" data-i18n="qf_err_msg">Please enter your
+                                message.</span>
+                        </div>
+
+                        <button type="submit" class="qf-submit" id="qf-submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            <span data-i18n="qf_submit">Send Query</span>
+                        </button>
+
+                        <!-- Success message -->
+                        <div class="qf-success" id="qfSuccess">
+                            <i class="fas fa-circle-check"></i>
+                            <div>
+                                <strong data-i18n="qf_success_title">Query Sent Successfully!</strong>
+                                <p data-i18n="qf_success_msg">Thank you! We'll contact you shortly on your provided
+                                    number.</p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+
+                    <div class="footer-brand-col">
+                        <div class="footer-brand">
+                            <div class="footer-brand-icon-img">
+                                <img src="icon.jfif" alt="OMM Sakthi Auto Spares" />
+                            </div>
+                            <div>
+                                <span class="footer-brand-name">OMM Sakthi Auto Spares</span>
+                                <span class="footer-brand-city" data-i18n="city_full">Pondicherry, India</span>
+                            </div>
+                        </div>
+                        <p class="footer-tagline" data-i18n="footer_tagline">
+                            A to Z Auto Spares for Bajaj, Piaggio &amp; Mahindra Vehicles. Your trusted spare parts
+                            partner in Pondicherry.
+                        </p>
+                        <a href="tel:+919843394160" class="footer-call-btn" id="footer-call-btn">
+                            <i class="fas fa-phone"></i> 98433 94160
+                        </a>
+                    </div>
+
+                    <div class="footer-links-col">
+                        <h4 data-i18n="footer_quick">Quick Links</h4>
+                        <ul>
+                            <li><a href="#home"><i class="fas fa-chevron-right"></i> <span
+                                        data-i18n="nav_home">Home</span></a></li>
+                            <li><a href="#about"><i class="fas fa-chevron-right"></i> <span
+                                        data-i18n="footer_about">About Us</span></a></li>
+                            <li><a href="#products"><i class="fas fa-chevron-right"></i> <span
+                                        data-i18n="nav_products">Products</span></a></li>
+                            <li><a href="#brands"><i class="fas fa-chevron-right"></i> <span
+                                        data-i18n="nav_brands">Brands</span></a></li>
+                            <li><a href="#why-us"><i class="fas fa-chevron-right"></i> <span
+                                        data-i18n="footer_whyus">Why Choose Us</span></a></li>
+                            <li><a href="#contact"><i class="fas fa-chevron-right"></i> <span
+                                        data-i18n="nav_contact">Contact</span></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-products-col">
+                        <h4 data-i18n="footer_parts">Parts We Sell</h4>
+                        <ul>
+                            <li><i class="fas fa-cogs"></i> <span data-i18n="p1_title">Engine Parts</span></li>
+                            <li><i class="fas fa-circle-stop"></i> <span data-i18n="p2_title">Brake Systems</span></li>
+                            <li><i class="fas fa-circle-nodes"></i> <span data-i18n="p3_title">Clutch &amp; Gear
+                                    Parts</span></li>
+                            <li><i class="fas fa-bolt"></i> <span data-i18n="p4_title">Electrical Components</span></li>
+                            <li><i class="fas fa-car-side"></i> <span data-i18n="p5_title">Suspension Parts</span></li>
+                            <li><i class="fas fa-layer-group"></i> <span data-i18n="p6_title_short">Body &amp;
+                                    Exterior</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-contact-col">
+                        <h4 data-i18n="footer_contact_info">Contact Info</h4>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>127, Thennansalai Street, Ayyanar Nagar, Pillaithottam, Pondicherry – 605013</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+919843394160">98433 94160</a>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-user-tie"></i>
+                            <span data-i18n="footer_owner">R.K. Gopalakrishnan (Proprietor)</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span data-i18n="footer_hours">Mon–Sat: 9AM–9PM | Sun: 9AM–2PM</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 <strong>OMM Sakthi Auto Spares</strong>. <span data-i18n="all_rights">All Rights
+                            Reserved.</span></p>
+                    <p class="footer-address-short">127, Thennansalai St, Ayyanar Nagar, Pondicherry – 605013</p>
+                    <div class="footer-social-links">
+                        <a href="https://www.facebook.com/share/1GBxUjeFmU/" target="_blank" rel="noopener noreferrer"
+                            class="footer-social-btn facebook-social-btn" id="footer-facebook-btn"
+                            aria-label="Visit our Facebook page">
+                            <i class="fab fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://wa.me/918610428823" target="_blank" rel="noopener noreferrer"
+                            class="footer-social-btn whatsapp-social-btn" id="footer-whatsapp-social-btn"
+                            aria-label="Chat on WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== FLOATING WHATSAPP BUTTON ===== -->
+    <a href="https://wa.me/918610428823?text=Hello%2C%20I%20need%20spare%20parts%20for%20my%20vehicle.%20Can%20you%20help%3F"
+        target="_blank" rel="noopener noreferrer" class="whatsapp-float" id="wa-float-btn"
+        aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="wa-float-label">Chat with us!</span>
+    </a>
+
+    <!-- ===== FLOATING FACEBOOK BUTTON ===== -->
+    <a href="https://www.facebook.com/share/1GBxUjeFmU/" target="_blank" rel="noopener noreferrer"
+        class="facebook-float" id="fb-float-btn" aria-label="Visit our Facebook page">
+        <i class="fab fa-facebook-f"></i>
+        <span class="fb-float-label">Facebook</span>
+    </a>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
